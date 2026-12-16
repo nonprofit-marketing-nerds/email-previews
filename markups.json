@@ -1,4 +1,18 @@
 {
+  "dmec/celebrate-dmecs-35th-anniversary-at-the-compliance": {
+    "name": "DMEC: Celebrate DMEC’s 35th anniversary at the Compliance Conference",
+    "previewUrl": "https://nonprofit-marketing-nerds.github.io/email-previews/dmec/celebrate-dmecs-35th-anniversary-at-the-compliance/",
+    "markupUrl": "https://app.markup.io/markup/d525cf45-9e1e-46c0-9683-47fc91a79c85",
+    "markupId": "d525cf45-9e1e-46c0-9683-47fc91a79c85",
+    "createdAt": "2026-12-16T17:07:36.116Z"
+  },
+  "dmec/celebrate-dmecs-35th-anniversary-at-the-compliance-2": {
+    "name": "DMEC: Celebrate DMEC’s 35th anniversary at the Compliance Conference",
+    "previewUrl": "https://nonprofit-marketing-nerds.github.io/email-previews/dmec/celebrate-dmecs-35th-anniversary-at-the-compliance-2/",
+    "markupUrl": "https://app.markup.io/markup/a9b1b6c0-2d25-48e9-8b4c-e1740fe49c59",
+    "markupId": "a9b1b6c0-2d25-48e9-8b4c-e1740fe49c59",
+    "createdAt": "2026-12-16T17:07:36.454Z"
+  },
   "dmec/co-email-1": {
     "name": "DMEC: New course: Stay current with Colorado leave laws",
     "previewUrl": "https://nonprofit-marketing-nerds.github.io/email-previews/dmec/co-email-1/",
@@ -54,6 +68,13 @@
     "markupUrl": "https://app.markup.io/markup/6ae835a6-1c8b-4636-bea3-3a0e4bf7fcb2",
     "markupId": "6ae835a6-1c8b-4636-bea3-3a0e4bf7fcb2",
     "createdAt": "2026-11-30T20:31:13.549Z"
+  },
+  "dmec/your-plans-for-portland-start-here": {
+    "name": "DMEC: Your plans for Portland start here",
+    "previewUrl": "https://nonprofit-marketing-nerds.github.io/email-previews/dmec/your-plans-for-portland-start-here/",
+    "markupUrl": "https://app.markup.io/markup/eef9a35d-e0b6-4eee-b1af-c9145f91e2e9",
+    "markupId": "eef9a35d-e0b6-4eee-b1af-c9145f91e2e9",
+    "createdAt": "2026-12-16T17:07:36.850Z"
   },
   "feeding-illinois/donorbox-receipt-emails": {
     "name": "FEEDING-ILLINOIS: Feeding Illinois: Donorbox thank-you and receipt emails (for review)",
